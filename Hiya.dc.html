@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Jost:wght@300;400;500&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+<script src="./image-slot.js"></script>
+<style>
+html,body{margin:0;background:#F4EEE6;color:#1E1A16;font-family:'Jost',sans-serif;-webkit-font-smoothing:antialiased}
+body{background-image:repeating-linear-gradient(90deg,rgba(74,58,46,.018) 0 1px,transparent 1px 3px),repeating-linear-gradient(0deg,rgba(74,58,46,.014) 0 1px,transparent 1px 4px)}
+*{box-sizing:border-box}
+a{color:#4A3A2E;text-decoration:none}
+a:hover{color:#1E1A16}
+::selection{background:#E6DACB}
+</style>
+</helmet>
+
+<div style="background:#1E1A16;color:#F4EEE6;font-size:11px;letter-spacing:.28em;text-transform:uppercase;text-align:center;padding:10px 16px">Complimentary delivery across the GCC · Made to measure on request</div>
+
+<header style="display:grid;grid-template-columns:1fr auto 1fr;align-items:center;padding:22px clamp(20px,5vw,64px);border-bottom:1px solid rgba(74,58,46,.18);gap:16px">
+  <nav style="display:flex;gap:28px;font-size:12px;letter-spacing:.2em;text-transform:uppercase;flex-wrap:wrap">
+    <a href="#collection">Collection</a><a href="#story">Our Story</a><a href="#brand">Brand</a>
+  </nav>
+  <a href="#" style="display:flex;align-items:center;gap:12px;color:#1E1A16">
+    <svg width="22" height="30" viewBox="0 0 44 60" fill="none" stroke="#4A3A2E" stroke-width="2"><path d="M4 58V24C4 13 12 4 22 4s18 9 18 20v34z"></path><path d="M13 58V28c0-6 4-11 9-11s9 5 9 11v30"></path></svg>
+    <span style="font-family:'Cormorant Garamond',serif;font-size:28px;font-weight:500;letter-spacing:.42em;margin-right:-.42em">HIYA</span>
+  </a>
+  <div style="display:flex;gap:28px;justify-content:flex-end;font-size:12px;letter-spacing:.2em;text-transform:uppercase">
+    <a href="#">Search</a><a href="#">Bag (0)</a>
+  </div>
+</header>
+
+<section style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:clamp(32px,5vw,80px);align-items:center;padding:clamp(48px,8vw,112px) clamp(20px,5vw,64px);max-width:1440px;margin:0 auto">
+  <div style="display:flex;flex-direction:column;gap:28px;max-width:560px">
+    <div style="font-size:11px;letter-spacing:.32em;text-transform:uppercase;color:#4A3A2E">Collection I — Autumn / Winter 2026</div>
+    <h1 style="font-family:'Cormorant Garamond',serif;font-weight:300;font-size:clamp(52px,7vw,104px);line-height:.98;margin:0;letter-spacing:-.01em;text-wrap:balance">Grace, worn <em style="font-weight:300">quietly.</em></h1>
+    <p style="font-size:16px;line-height:1.75;color:#4A3A2E;margin:0;font-weight:300;max-width:440px;text-wrap:pretty">Abayas cut with intention — fluid silhouettes in fine crepe and silk, finished by hand and made to be kept for years.</p>
+    <div style="display:flex;gap:16px;flex-wrap:wrap;margin-top:8px">
+      <a href="#collection" style="background:#1E1A16;color:#F4EEE6;padding:17px 34px;font-size:12px;letter-spacing:.24em;text-transform:uppercase" style-hover="background:#4A3A2E;color:#F4EEE6">Shop the collection</a>
+      <a href="#story" style="border:1px solid #1E1A16;color:#1E1A16;padding:16px 34px;font-size:12px;letter-spacing:.24em;text-transform:uppercase" style-hover="background:#E6DACB">Our story</a>
+    </div>
+  </div>
+  <div style="position:relative;width:100%;max-width:560px;justify-self:center;aspect-ratio:4/5">
+    <div style="position:absolute;inset:-14px;border:1px solid #A88A5C;border-radius:999px 999px 0 0;pointer-events:none"></div>
+    <image-slot id="hero" shape="rect" mask="inset(0 round 999px 999px 0 0)" placeholder="Hero campaign photo — model in signature abaya" style="width:100%;height:100%"></image-slot>
+  </div>
+</section>
+
+<div style="border-top:1px solid rgba(74,58,46,.18);border-bottom:1px solid rgba(74,58,46,.18);display:flex;justify-content:center;gap:clamp(20px,4vw,56px);flex-wrap:wrap;padding:22px 20px;font-family:'Cormorant Garamond',serif;font-style:italic;font-size:20px;color:#4A3A2E">
+  <span>Considered cuts</span><span style="color:#A88A5C">◆</span><span>Fine fabrics</span><span style="color:#A88A5C">◆</span><span>Hand-finished</span><span style="color:#A88A5C">◆</span><span>Made to be kept</span>
+</div>
+
+<section id="collection" style="padding:clamp(64px,9vw,128px) clamp(20px,5vw,64px);max-width:1440px;margin:0 auto;display:flex;flex-direction:column;gap:56px">
+  <div style="display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap">
+    <div style="display:flex;flex-direction:column;gap:14px">
+      <div style="font-size:11px;letter-spacing:.32em;text-transform:uppercase;color:#4A3A2E">The Collection</div>
+      <h2 style="font-family:'Cormorant Garamond',serif;font-weight:300;font-size:clamp(40px,5vw,64px);margin:0;line-height:1">Signature pieces</h2>
+    </div>
+    <a href="#" style="font-size:12px;letter-spacing:.24em;text-transform:uppercase;border-bottom:1px solid #4A3A2E;padding-bottom:4px">View all</a>
+  </div>
+  <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr));gap:clamp(24px,3vw,40px)">
+    <sc-for list="{{ products }}" as="p" hint-placeholder-count="3">
+      <a href="#" style="display:flex;flex-direction:column;gap:18px;color:#1E1A16">
+        <div style="aspect-ratio:3/4;width:100%;background:#E6DACB;border-radius:400px 400px 0 0;overflow:hidden">
+          <image-slot id="{{ p.id }}" shape="rect" mask="inset(0 round 400px 400px 0 0)" placeholder="{{ p.ph }}"></image-slot>
+        </div>
+        <div style="display:flex;justify-content:space-between;align-items:baseline;gap:12px">
+          <div style="display:flex;flex-direction:column;gap:4px">
+            <span style="font-family:'Cormorant Garamond',serif;font-size:26px;font-weight:400">{{ p.name }}</span>
+            <span style="font-size:13px;color:#4A3A2E;font-weight:300">{{ p.desc }}</span>
+          </div>
+          <span style="font-size:13px;letter-spacing:.08em">{{ p.price }}</span>
+        </div>
+      </a>
+    </sc-for>
+  </div>
+</section>
+
+<section id="story" style="background:#1E1A16;color:#F4EEE6;padding:clamp(72px,10vw,144px) clamp(20px,5vw,64px)">
+  <div style="max-width:1200px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:clamp(40px,6vw,96px);align-items:center">
+    <div style="display:flex;flex-direction:column;align-items:center;gap:12px;text-align:center">
+      <div style="font-family:'Amiri',serif;font-size:clamp(120px,16vw,200px);line-height:1;color:#C9AE82" dir="rtl">حياء</div>
+      <div style="font-family:'Cormorant Garamond',serif;font-style:italic;font-size:22px;color:#E6DACB">ḥayāʾ — grace, modesty, dignity</div>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:24px">
+      <div style="font-size:11px;letter-spacing:.32em;text-transform:uppercase;color:#C9AE82">Our Story</div>
+      <h2 style="font-family:'Cormorant Garamond',serif;font-weight:300;font-size:clamp(36px,4.4vw,56px);margin:0;line-height:1.08;text-wrap:balance">A name that holds a value, not a trend.</h2>
+      <p style="font-size:16px;line-height:1.8;font-weight:300;color:#E6DACB;margin:0;text-wrap:pretty">Hiya is built on a quiet conviction: that modesty and elegance are the same gesture. Each abaya begins with the fall of the fabric and ends with a hand-finished hem — nothing added that doesn't need to be there.</p>
+      <a href="#" style="color:#F4EEE6;font-size:12px;letter-spacing:.24em;text-transform:uppercase;border-bottom:1px solid #C9AE82;padding-bottom:4px;align-self:flex-start" style-hover="color:#C9AE82">Read the journal</a>
+    </div>
+  </div>
+</section>
+
+<section style="padding:clamp(64px,9vw,128px) clamp(20px,5vw,64px);max-width:1440px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:clamp(32px,4vw,64px)">
+  <sc-for list="{{ craft }}" as="c" hint-placeholder-count="3">
+    <div style="display:flex;flex-direction:column;gap:16px;border-top:1px solid #4A3A2E;padding-top:24px">
+      <span style="font-family:'Cormorant Garamond',serif;font-size:18px;font-style:italic;color:#A88A5C">{{ c.n }}</span>
+      <h3 style="font-family:'Cormorant Garamond',serif;font-weight:400;font-size:32px;margin:0">{{ c.t }}</h3>
+      <p style="font-size:15px;line-height:1.75;font-weight:300;color:#4A3A2E;margin:0;text-wrap:pretty">{{ c.d }}</p>
+    </div>
+  </sc-for>
+</section>
+
+<sc-if value="{{ showGuide }}" hint-placeholder-val="{{ true }}">
+<section id="brand" style="background:#EDE4D8;padding:clamp(64px,9vw,128px) clamp(20px,5vw,64px);border-top:1px solid rgba(74,58,46,.18)">
+  <div style="max-width:1280px;margin:0 auto;display:flex;flex-direction:column;gap:72px">
+    <div style="display:flex;flex-direction:column;gap:14px;max-width:640px">
+      <div style="font-size:11px;letter-spacing:.32em;text-transform:uppercase;color:#4A3A2E">Brand Identity</div>
+      <h2 style="font-family:'Cormorant Garamond',serif;font-weight:300;font-size:clamp(40px,5vw,64px);margin:0;line-height:1">The Hiya system</h2>
+      <p style="font-size:15px;line-height:1.75;font-weight:300;color:#4A3A2E;margin:0">Logo, palette, type and surface — the foundations every Hiya touchpoint is built from.</p>
+    </div>
+
+    <div style="display:flex;flex-direction:column;gap:24px">
+      <div style="font-size:12px;letter-spacing:.24em;text-transform:uppercase;display:flex;gap:16px;align-items:center"><span style="color:#A88A5C">01</span>Logo</div>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:20px">
+        <div style="background:#F4EEE6;aspect-ratio:4/3;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;border:1px solid rgba(74,58,46,.14)">
+          <svg width="44" height="60" viewBox="0 0 44 60" fill="none" stroke="#4A3A2E" stroke-width="1.6"><path d="M4 58V24C4 13 12 4 22 4s18 9 18 20v34z"></path><path d="M13 58V28c0-6 4-11 9-11s9 5 9 11v30"></path></svg>
+          <span style="font-family:'Cormorant Garamond',serif;font-size:40px;font-weight:500;letter-spacing:.42em;margin-right:-.42em">HIYA</span>
+          <span style="font-size:10px;letter-spacing:.4em;text-transform:uppercase;color:#4A3A2E;margin-right:-.4em">Abaya House</span>
+        </div>
+        <div style="background:#1E1A16;aspect-ratio:4/3;display:flex;align-items:center;justify-content:center;gap:16px">
+          <svg width="30" height="40" viewBox="0 0 44 60" fill="none" stroke="#C9AE82" stroke-width="1.8"><path d="M4 58V24C4 13 12 4 22 4s18 9 18 20v34z"></path><path d="M13 58V28c0-6 4-11 9-11s9 5 9 11v30"></path></svg>
+          <span style="font-family:'Cormorant Garamond',serif;font-size:34px;font-weight:500;letter-spacing:.42em;color:#F4EEE6;margin-right:-.42em">HIYA</span>
+        </div>
+        <div style="background:#4A3A2E;aspect-ratio:4/3;display:flex;align-items:center;justify-content:center;gap:28px">
+          <div style="width:96px;height:96px;border-radius:50%;border:1px solid #C9AE82;display:flex;align-items:center;justify-content:center">
+            <svg width="34" height="46" viewBox="0 0 44 60" fill="none" stroke="#F4EEE6" stroke-width="1.8"><path d="M4 58V24C4 13 12 4 22 4s18 9 18 20v34z"></path><path d="M13 58V28c0-6 4-11 9-11s9 5 9 11v30"></path></svg>
+          </div>
+          <span style="font-family:'Amiri',serif;font-size:56px;color:#F4EEE6" dir="rtl">حياء</span>
+        </div>
+      </div>
+      <p style="font-size:14px;line-height:1.7;font-weight:300;color:#4A3A2E;margin:0;max-width:640px">The mark is a double arch — a doorway and a veil, echoing the silhouette of the abaya. Wordmark set in Cormorant Garamond Medium, tracked +420.</p>
+    </div>
+
+    <div style="display:flex;flex-direction:column;gap:24px">
+      <div style="font-size:12px;letter-spacing:.24em;text-transform:uppercase;display:flex;gap:16px;align-items:center"><span style="color:#A88A5C">02</span>Colour</div>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:16px">
+        <sc-for list="{{ colors }}" as="c" hint-placeholder-count="6">
+          <div style="display:flex;flex-direction:column;gap:12px">
+            <div style="aspect-ratio:1/1.15;background:{{ c.hex }};border:1px solid rgba(74,58,46,.14);border-radius:999px 999px 0 0"></div>
+            <div style="display:flex;flex-direction:column;gap:2px">
+              <span style="font-family:'Cormorant Garamond',serif;font-size:22px">{{ c.name }}</span>
+              <span style="font-size:12px;letter-spacing:.1em;color:#4A3A2E">{{ c.hex }} · {{ c.role }}</span>
+            </div>
+          </div>
+        </sc-for>
+      </div>
+    </div>
+
+    <div style="display:flex;flex-direction:column;gap:24px">
+      <div style="font-size:12px;letter-spacing:.24em;text-transform:uppercase;display:flex;gap:16px;align-items:center"><span style="color:#A88A5C">03</span>Typography</div>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:20px">
+        <div style="background:#F4EEE6;padding:36px;display:flex;flex-direction:column;gap:20px;border:1px solid rgba(74,58,46,.14)">
+          <span style="font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:#4A3A2E">Display — Cormorant Garamond</span>
+          <span style="font-family:'Cormorant Garamond',serif;font-weight:300;font-size:88px;line-height:1">Aa <em>Aa</em></span>
+          <span style="font-family:'Cormorant Garamond',serif;font-size:24px;line-height:1.3">Headlines, product names, editorial quotes. Light 300 & Italic.</span>
+        </div>
+        <div style="background:#F4EEE6;padding:36px;display:flex;flex-direction:column;gap:20px;border:1px solid rgba(74,58,46,.14)">
+          <span style="font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:#4A3A2E">Text — Jost</span>
+          <span style="font-weight:300;font-size:88px;line-height:1">Aa</span>
+          <span style="font-size:15px;line-height:1.7;font-weight:300">Body copy, navigation and labels. Light 300 for reading; Regular in uppercase with wide tracking for UI.</span>
+        </div>
+        <div style="background:#F4EEE6;padding:36px;display:flex;flex-direction:column;gap:20px;border:1px solid rgba(74,58,46,.14)">
+          <span style="font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:#4A3A2E">Arabic — Amiri</span>
+          <span style="font-family:'Amiri',serif;font-size:80px;line-height:1.1" dir="rtl">أناقة</span>
+          <span style="font-size:15px;line-height:1.7;font-weight:300">Bilingual headlines and the Arabic logotype. Pairs with Cormorant in contrast and rhythm.</span>
+        </div>
+      </div>
+    </div>
+
+    <div style="display:flex;flex-direction:column;gap:24px">
+      <div style="font-size:12px;letter-spacing:.24em;text-transform:uppercase;display:flex;gap:16px;align-items:center"><span style="color:#A88A5C">04</span>Background &amp; surface</div>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:16px">
+        <div style="aspect-ratio:4/3;background-color:#F4EEE6;background-image:repeating-linear-gradient(90deg,rgba(74,58,46,.05) 0 1px,transparent 1px 3px),repeating-linear-gradient(0deg,rgba(74,58,46,.04) 0 1px,transparent 1px 4px);border:1px solid rgba(74,58,46,.14);display:flex;align-items:flex-end;padding:20px;font-size:12px;letter-spacing:.2em;text-transform:uppercase">Linen ivory — primary</div>
+        <div style="aspect-ratio:4/3;background:#1E1A16;display:flex;align-items:flex-end;padding:20px;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:#F4EEE6">Night ink — editorial</div>
+        <div style="aspect-ratio:4/3;background-color:#E6DACB;background-image:radial-gradient(circle at 50% 120%,transparent 0 38%,rgba(74,58,46,.12) 38% 38.4%,transparent 38.4% 52%,rgba(74,58,46,.12) 52% 52.4%,transparent 52.4%);display:flex;align-items:flex-end;padding:20px;font-size:12px;letter-spacing:.2em;text-transform:uppercase">Sand arch — packaging</div>
+        <div style="aspect-ratio:4/3;background:#4A3A2E;display:flex;align-items:flex-end;padding:20px;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:#F4EEE6;border-top:3px solid #C9AE82">Oud — accent surface</div>
+      </div>
+    </div>
+  </div>
+</section>
+</sc-if>
+
+<section style="padding:clamp(64px,9vw,120px) clamp(20px,5vw,64px);display:flex;flex-direction:column;align-items:center;gap:24px;text-align:center">
+  <svg width="28" height="38" viewBox="0 0 44 60" fill="none" stroke="#A88A5C" stroke-width="1.8"><path d="M4 58V24C4 13 12 4 22 4s18 9 18 20v34z"></path><path d="M13 58V28c0-6 4-11 9-11s9 5 9 11v30"></path></svg>
+  <h2 style="font-family:'Cormorant Garamond',serif;font-weight:300;font-size:clamp(34px,4vw,52px);margin:0">Join the Hiya circle</h2>
+  <p style="font-size:15px;font-weight:300;color:#4A3A2E;margin:0;max-width:440px;line-height:1.7">First access to new collections, private appointments and studio notes.</p>
+  <div style="display:flex;width:100%;max-width:480px;border-bottom:1px solid #1E1A16;margin-top:12px">
+    <input placeholder="Your email address" style="flex:1;min-width:0;background:transparent;border:0;outline:0;padding:14px 0;font-family:'Jost',sans-serif;font-size:15px;color:#1E1A16">
+    <button style="background:transparent;border:0;font-family:'Jost',sans-serif;font-size:12px;letter-spacing:.24em;text-transform:uppercase;cursor:pointer;color:#1E1A16">Subscribe</button>
+  </div>
+</section>
+
+<footer style="background:#1E1A16;color:#E6DACB;padding:56px clamp(20px,5vw,64px) 32px;display:flex;flex-direction:column;gap:48px">
+  <div style="display:flex;justify-content:space-between;gap:40px;flex-wrap:wrap">
+    <span style="font-family:'Cormorant Garamond',serif;font-size:32px;font-weight:500;letter-spacing:.42em;color:#F4EEE6">HIYA</span>
+    <div style="display:flex;gap:64px;flex-wrap:wrap;font-size:13px;font-weight:300">
+      <div style="display:flex;flex-direction:column;gap:10px"><span style="font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:#C9AE82">Shop</span><a href="#" style="color:#E6DACB">Abayas</a><a href="#" style="color:#E6DACB">Kimonos</a><a href="#" style="color:#E6DACB">Shaylas</a></div>
+      <div style="display:flex;flex-direction:column;gap:10px"><span style="font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:#C9AE82">House</span><a href="#" style="color:#E6DACB">Our story</a><a href="#" style="color:#E6DACB">Appointments</a><a href="#" style="color:#E6DACB">Care guide</a></div>
+      <div style="display:flex;flex-direction:column;gap:10px"><span style="font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:#C9AE82">Follow</span><a href="#" style="color:#E6DACB">Instagram</a><a href="#" style="color:#E6DACB">TikTok</a><a href="#" style="color:#E6DACB">Pinterest</a></div>
+    </div>
+  </div>
+  <div style="border-top:1px solid rgba(230,218,203,.2);padding-top:24px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:12px;letter-spacing:.1em;color:#B8AA98">
+    <span>© 2026 Hiya Abaya House</span><span>Privacy · Terms · Shipping</span>
+  </div>
+</footer>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;showBrandGuide&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;}}">
+class Component extends DCLogic {
+  renderVals() {
+    return {
+      showGuide: this.props.showBrandGuide ?? true,
+      products: [
+        { id: 'p1', name: 'Noor', desc: 'Pleated crepe abaya, onyx', price: 'AED 1,250', ph: 'Noor — onyx crepe' },
+        { id: 'p2', name: 'Layla', desc: 'Silk-trim open abaya, sand', price: 'AED 1,480', ph: 'Layla — sand silk trim' },
+        { id: 'p3', name: 'Sahar', desc: 'Bisht-sleeve abaya, oud', price: 'AED 1,690', ph: 'Sahar — oud bisht sleeve' }
+      ],
+      craft: [
+        { n: 'i.', t: 'The fabric', d: 'Japanese crepe, Korean nidha and pure silk — chosen for how they fall, breathe and age.' },
+        { n: 'ii.', t: 'The cut', d: 'Generous, fluid lines drafted to move with you, never cling. Every length adjusted to your height.' },
+        { n: 'iii.', t: 'The finish', d: 'Hand-rolled hems and discreet detailing — luxury you feel before anyone sees it.' }
+      ],
+      colors: [
+        { name: 'Linen Ivory', hex: '#F4EEE6', role: 'Background' },
+        { name: 'Desert Sand', hex: '#E6DACB', role: 'Surface' },
+        { name: 'Muted Gold', hex: '#A88A5C', role: 'Accent' },
+        { name: 'Pale Gold', hex: '#C9AE82', role: 'Accent on dark' },
+        { name: 'Oud', hex: '#4A3A2E', role: 'Secondary text' },
+        { name: 'Night Ink', hex: '#1E1A16', role: 'Primary text' }
+      ]
+    };
+  }
+}
+</script>
+</body>
+</html>
